@@ -1,0 +1,9 @@
+# data and derived files (not redistributed)
+Brain_Data_Organised/
+Validacion_mascara/
+brain_masks_256/
+*.csv
+*.tiff
+*.nii.gz
+.ipynb_checkpoints/
+__pycache__/

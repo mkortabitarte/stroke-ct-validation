@@ -1,0 +1,13 @@
+# Versions used in Google Colab (Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+statsmodels==0.15.0
+matplotlib==3.10.0
+tqdm==4.67.3
+pillow
+SimpleITK
+# PyRadiomics was installed from GitHub (version 3.1.1.dev111)
+pyradiomics @ git+https://github.com/AIM-Harvard/pyradiomics.git
