@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code for: Slice-level versus patient-level validation in CT stroke classification"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Kortabitarte
+    given-names: Maialen
+    orcid: "https://orcid.org/0009-0004-3196-554X"
+    affiliation: "eVIDA Research Group, University of Deusto"
+  - family-names: Osa-Sanchez
+    given-names: Ainhoa
+    orcid: "https://orcid.org/0000-0001-5871-168X"
+    affiliation: "eVIDA Research Group, University of Deusto"
+  - family-names: Garcia-Zapirain
+    given-names: Begonya
+    orcid: "https://orcid.org/0000-0002-9356-1186"
+    affiliation: "eVIDA Research Group, University of Deusto"
+license: MIT
+repository-code: "https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO"
+keywords:
+  - data leakage
+  - stroke
+  - computed tomography
+  - radiomics
+  - cross-validation
