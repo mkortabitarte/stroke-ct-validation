@@ -17,7 +17,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-9356-1186"
     affiliation: "eVIDA Research Group, University of Deusto"
 license: MIT
-repository-code: "https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO"
+repository-code: "https://github.com/mkortabitarte/stroke-ct-validation"
 keywords:
   - data leakage
   - stroke
