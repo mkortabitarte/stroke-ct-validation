@@ -65,7 +65,9 @@ See `requirements.txt`. PyRadiomics was installed from its GitHub repository (ve
 
 If you use this code, please cite the paper and the archived version of this repository (see `CITATION.cff`).
 
-DOI of the archived code: *to be added after the Zenodo release*.
+[![DOI](https://zenodo.org/badge/github/1511637224.svg)](https://doi.org/10.5281/zenodo.25637478)
+
+DOI of the archived code: [10.5281/zenodo.25637478](https://doi.org/10.5281/zenodo.25637478)
 
 ## Licence
 
