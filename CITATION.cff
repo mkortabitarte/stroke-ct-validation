@@ -18,6 +18,7 @@ authors:
     affiliation: "eVIDA Research Group, University of Deusto"
 license: MIT
 repository-code: "https://github.com/mkortabitarte/stroke-ct-validation"
+doi: "10.5281/zenodo.25637478"
 keywords:
   - data leakage
   - stroke
